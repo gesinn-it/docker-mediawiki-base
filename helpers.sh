@@ -1,6 +1,6 @@
 #!/bin/bash
 declare -A peclVersions=(
-	[APCu]="5.1.28"
+	[APCu]="5.2.0"
 	[ast]="1.1.4"
 )
 
